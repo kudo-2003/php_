@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "name": "iPhone 15 Pro",
+        "price": 28990000,
+        "quantity": 10,
+        "description": "Điện thoại Apple, chip A17 Pro",
+        "created_at": "2026-12-18 10:00:00"
+    },
+    {
+        "id": 2,
+        "name": "Samsung Galaxy S24",
+        "price": 22990000,
+        "quantity": 15,
+        "description": "Điện thoại Samsung, camera 200MP",
+        "created_at": "2026-12-18 10:05:00"
+    }
+]
